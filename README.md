@@ -1,4 +1,4 @@
-app <div align="center">
+/workspaces/ps5-game-scraper/copilot-worktrees/ps5-game-scraper/psychic-spoonapp <div align="center">
 <img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/ad531d21-9a7e-49b2-86be-4bf2be2267b0" />
 
 # 🎮 PS5 Game Browser
