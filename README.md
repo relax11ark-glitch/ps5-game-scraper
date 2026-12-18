@@ -1,13 +1,9 @@
-/workspaces/ps5-game-scraper/copilot-worktrees/ps5-game-scraper/psychic-spoonapp <div align="center">
+<div align="center">
 <img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/ad531d21-9a7e-49b2-86be-4bf2be2267b0" />
 
 # 🎮 PS5 Game Browser
 
 **Browse, search, and download from a huge PS5 game library — all from one clean desktop app.**
-
-[![Latest Release](https://img.shields.io/github/v/release/NookieAI/PS5-Game-Scraper?label=latest&color=0070d1&style=for-the-badge)](https://github.com/NookieAI/PS5-Game-Scraper/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/NookieAI/PS5-Game-Scraper/total?color=0070d1&style=for-the-badge)](https://github.com/NookieAI/PS5-Game-Scraper/releases)
-[![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20macOS%20%7C%20Linux-0070d1?style=for-the-badge)](#-install)
 </div>
 
 ---
@@ -46,34 +42,25 @@ Grab the right file for your computer from the **[Latest Release](https://github
 1. Download `PS5 Game Browser v*.exe` from the [releases page](https://github.com/NookieAI/PS5-Game-Scraper/releases/latest).
 2. Put it anywhere you like — Desktop, Downloads, a folder on your D: drive, even a USB stick. **No installer.**
 3. Double-click to run.
-4. If Windows SmartScreen shows **"Windows protected your PC"**:
-   - Click **More info**.
-   - Click **Run anyway**.
-5. Keep the `.exe` on your computer after the first launch; moving or deleting it removes the application. To uninstall, delete the `.exe`.
+4. **Windows will probably show a blue "Windows protected your PC" screen** — this happens to every small app that doesn't pay Microsoft for a code-signing certificate. Click **More info**, then **Run anyway**.
+5. The app remembers nothing about its location. To "uninstall," just delete the .exe. To move it, drag it anywhere.
 
 ### 🍎 Mac
 
 1. Download the `.app.zip` file that matches your Mac (see the table above).
 2. Double-click the `.zip` to unzip — you'll get **PS5 Game Browser.app**.
-3. Move the app to Applications or any location you prefer.
-4. The first time you open it, macOS Gatekeeper may show *"PS5 Game Browser can't be opened because Apple cannot check it for malicious software."*
-   - Right-click (or Control-click) **PS5 Game Browser.app**.
-   - Choose **Open**, then click **Open** in the confirmation dialog.
-5. If macOS reports that the app is damaged or incomplete, re-download the `.app.zip` for the correct Mac architecture and try again.
-6. Future updates install automatically without re-prompting.
+3. Put it anywhere you want — Applications, Desktop, an external drive. Then double-click to open.
+4. The first time you open it: macOS will refuse and say *"PS5 Game Browser can't be opened because Apple cannot check it for malicious software."* This is normal for apps not sold through the App Store.
+   - **Right-click** (or Control-click) the app → choose **Open** → click **Open** on the warning dialog.
+   - You only have to do this once. After that, double-click works normally.
+5. Future updates install automatically without re-prompting.
 
 ### 🐧 Linux
 
 1. Download `PS5 Game Browser v*_amd64.AppImage`.
-2. Open the downloaded file's Properties and enable **Execute** (permission name varies by desktop), or run:
-   ```bash
-   chmod +x "$HOME/Downloads/PS5 Game Browser"*.AppImage
-   ```
-3. Launch the AppImage by double-clicking it or running:
-   ```bash
-   "$HOME/Downloads/PS5 Game Browser"*.AppImage
-   ```
-4. If the executable is in another folder, replace `$HOME/Downloads` with that folder's path.
+2. Right-click it → Properties → make it executable.  
+   *(Or in a terminal: `chmod +x "PS5 Game Browser"*.AppImage`)*
+3. Double-click to run. Put it wherever you like — it's a single file with no install step.
 
 ---
 
