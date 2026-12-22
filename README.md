@@ -1,4 +1,6 @@
-<div align="center">
+$ git --no-pager status --short --branch
+## ideal-barnacle
+<shellId: 13 completed with exit code 0><div align="center">
 <img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/ad531d21-9a7e-49b2-86be-4bf2be2267b0" />
 
 # 🎮 PS5 Game Browser
