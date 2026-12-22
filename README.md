@@ -85,7 +85,7 @@ Once you're in:
 
 | What you want | How to do it |
 |---|---|
-| 🔍 **Find a game** | Type in the search box at the top |
+| 🔍 **Find a game** | Type a title like **ARK** in the search box at the top |
 | 🆕 **See what's new** | The default view shows newest first |
 | 🅰️ **Browse alphabetically** | Click the **Sort: Date** button — it flips to **Sort: Title** |
 | 📥 **Download a game** | Click any game card → pick a mirror in the popup |
