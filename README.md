@@ -182,3 +182,4 @@ Open an [Issue](https://github.com/NookieAI/PS5-Game-Scraper/issues) and describ
 **Made with care by [@NookieAI](https://github.com/NookieAI)** · Free to use, no strings attached.
 
 </div>
+all
