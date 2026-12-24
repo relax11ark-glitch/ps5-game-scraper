@@ -1,9 +1,13 @@
 <div align="center">
 <img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/ad531d21-9a7e-49b2-86be-4bf2be2267b0" />
 
+<img width="256" height="256" alt="PS5 neon icon" src="./assets/icon.png" />
+
 # 🎮 PS5 Game Browser
 
 **Browse, search, and download from a huge PS5 game library — all from one clean desktop app.**
+
+[Download the PNG icon](./assets/icon.png) · [Download the Windows ICO](./assets/icon1.ico)
 </div>
 
 ---
